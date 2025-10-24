@@ -4,7 +4,7 @@ discipline, takmičenja, učesnike, kao i njihove prijave i nastupe na takmičen
 Cilj sistema je da omogući efikasno praćenje, organizaciju i analizu podataka o prijavama i nastupima sportista na takmičenjima.
 
 
-# Funkcionalnosti
+## Funkcionalnosti
 Sistem omogućava:
 * pregled, pretragu, unos, ažuriranje i brisanje informacija o svim relevantnim entitetima;
 * vođenje evidencije o Olimpijskim igrama, sportovima, disciplinama, takmičenjima i fazama takmičenja;
@@ -13,7 +13,7 @@ Sistem omogućava:
 * prikaz broja osvojenih medalja po nacionalnim komitetima.
 
 
-# Glavni entiteti
+## Glavni entiteti
 * Olimpijski komiteti
   * Obuhvataju Međunarodni olimpijski komitet (skraćeno MOK) i Nacionalne olimpijske komitete (skraćeno NOK).
   * MOK ima najveći nivo ovlaštenja u sistemu i predstavlja upravno tijelo.
@@ -47,12 +47,12 @@ Sistem omogućava:
   * Nastup u finalu i nastup za bronzu (na istom takmičenju) su međusobno isključivi za posmatranog takmičara.
 
  
-# Izvještavanje
+## Izvještavanje
 Sistem omogućava pregled broja osvojenih medalja po olimpijskim komitetima, pri čemu su medalje klasifikovane po vrstama (zlato, srebro, bronza), 
 a komiteti sortirani po ukupnom broju osvojenih medalja.
 
 
-# Mogućnost proširenja
+## Mogućnost proširenja
 Postoji mogućnost proširenja funkcionalnosti sistema na sljedeće načine:
 * podrška za timove kao učesnike;
 * podrška za timska i mješovita takmičenja;
@@ -60,12 +60,12 @@ Postoji mogućnost proširenja funkcionalnosti sistema na sljedeće načine:
 * proširen sistem statistike i prikaza rezultata.
 
 
-# Tehnologije
+## Tehnologije
 Primijenjeni alati i tehnologije:
 * Java / Java Swing - poslovna logika i grafički korisnički interfejs
 * MySQL / JDBC - baza podataka i upravljanje entitetima
 * Eclipse / MySQL Workbench - okruženja za razvoj
 
 
-## Autorska prava
+# Autorska prava
 © 2025 Aleksandra Vučićević. Sva prava zadržana.
